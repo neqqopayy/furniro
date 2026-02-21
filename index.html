@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Furniro - Дизайн интерьера</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<div class="page">
+			<header class="site-header">
+				<div class="logo">
+					<img src="assets/2727769ba74736d502746301ed573ed8940fc322.png" alt="Furniro логотип" />
+					<span>Furniro</span>
+				</div>
+				<nav class="site-nav">
+					<a href="#">Главная</a>
+					<a href="#">Магазин</a>
+					<a href="#">О нас</a>
+					<a href="#">Контакты</a>
+				</nav>
+				<div class="header-icons">
+					<img class="icon" src="assets/user-icon.svg" alt="Аккаунт" />
+					<img class="icon" src="assets/search-icon.svg" alt="Поиск" />
+					<div class="icon-with-badge">
+						<img class="icon" src="assets/heart-icon.svg" alt="Избранное" />
+						<span class="badge-counter favorites-counter">0</span>
+					</div>
+					<div class="icon-with-badge">
+						<img class="icon" src="assets/cart-icon.svg" alt="Корзина" />
+						<span class="badge-counter cart-counter">0</span>
+					</div>
+				</div>
+			</header>
+
+			<section class="hero">
+				<img
+					class="hero-bg"
+					src="assets/98fb219fa11f805aade2224f1d6658764a2395df.png"
+					alt="Скандинавский интерьер"
+				/>
+				<div class="hero-card">
+					<p class="eyebrow">Новое поступление</p>
+					<h1>Откройте нашу<br />новую коллекцию</h1>
+					<p class="hero-text">
+						Высококачественная мебель для вашего дома по доступным ценам. 
+						Создайте уют и комфорт в каждом уголке вашего интерьера вместе с нами.
+					</p>
+					<button class="primary-btn">КУПИТЬ СЕЙЧАС</button>
+				</div>
+			</section>
+
+			<section class="range">
+				<div class="section-title">
+					<h2>Наш ассортимент</h2>
+					<p>Исследуйте разнообразие стильной мебели для каждой комнаты в вашем доме.</p>
+				</div>
+				<div class="range-grid">
+					<div class="range-card">
+						<img src="assets/5d5bc0a53955a248508269d19cf26f56b5e5adf5.png" alt="Столовая" />
+						<h3>Столовая</h3>
+					</div>
+					<div class="range-card">
+						<img src="assets/37408e444bdba3a6bef9d68df2d9a06e32e96c61.png" alt="Гостиная" />
+						<h3>Гостиная</h3>
+					</div>
+					<div class="range-card">
+						<img src="assets/19cccd0f64cd762e08e97b4f211ef59412e77241.png" alt="Спальня" />
+						<h3>Спальня</h3>
+					</div>
+				</div>
+			</section>
+
+			<section class="products">
+				<h2 class="center-title">Наши товары</h2>
+				<div class="products-grid">
+					<article class="product-card">
+						<div class="product-image">
+							<img src="assets/3ed353edbdb0310fb379a6b1828809d2c0652533.png" alt="Syltherine" />
+							<span class="badge discount">-30%</span>
+							<div class="product-overlay">
+								<button class="add-to-cart-btn">Добавить в корзину</button>
+								<div class="product-actions">
+									<button class="favorite-btn" title="Добавить в избранное">
+										<svg width="20" height="18" viewBox="0 0 20 18" fill="none">
+											<path d="M10 17.25L8.525 15.925C3.4 11.36 0 8.27 0 4.5C0 1.99 1.99 0 4.5 0C5.74 0 6.91 0.54 7.75 1.39C8.09 1.73 8.38 2.12 8.62 2.54C8.86 2.12 9.15 1.73 9.49 1.39C10.33 0.54 11.5 0 12.75 0C15.26 0 17.25 1.99 17.25 4.5C17.25 8.27 13.85 11.36 8.725 15.925L10 17.25Z" fill="currentColor"/>
+										</svg>
+									</button>
+									<button class="share-btn" title="Поделиться">
+										<svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+											<path d="M12 5.5C13.38 5.5 14.5 4.38 14.5 3C14.5 1.62 13.38 0.5 12 0.5C10.62 0.5 9.5 1.62 9.5 3C9.5 3.18 9.53 3.35 9.57 3.51L4.57 6.51C4.09 6.04 3.45 5.75 2.75 5.75C1.37 5.75 0.25 6.87 0.25 8.25C0.25 9.63 1.37 10.75 2.75 10.75C3.45 10.75 4.09 10.46 4.57 9.99L9.57 12.99C9.53 13.15 9.5 13.32 9.5 13.5C9.5 14.88 10.62 16 12 16C13.38 16 14.5 14.88 14.5 13.5C14.5 12.12 13.38 11 12 11C11.3 11 10.66 11.29 10.18 11.76L5.18 8.76C5.22 8.6 5.25 8.43 5.25 8.25C5.25 8.07 5.22 7.9 5.18 7.74L10.18 4.74C10.66 5.21 11.3 5.5 12 5.5Z" fill="currentColor"/>
+										</svg>
+									</button>
+								</div>
+							</div>
+						</div>
+						<h3>Syltherine</h3>
+						<p class="product-desc">Стильный стул для кафе</p>
+						<div class="price-row">
+							<span class="price">75.000 ₸</span>
+							<span class="old-price">105.000 ₸</span>
+						</div>
+					</article>
+					<article class="product-card">
+						<div class="product-image">
+							<img src="assets/37408e444bdba3a6bef9d68df2d9a06e32e96c61.png" alt="Leviosa" />
+							<div class="product-overlay">
+								<button class="add-to-cart-btn">Добавить в корзину</button>
+								<div class="product-actions">
+									<button class="favorite-btn" title="Добавить в избранное">
+										<svg width="20" height="18" viewBox="0 0 20 18" fill="none">
+											<path d="M10 17.25L8.525 15.925C3.4 11.36 0 8.27 0 4.5C0 1.99 1.99 0 4.5 0C5.74 0 6.91 0.54 7.75 1.39C8.09 1.73 8.38 2.12 8.62 2.54C8.86 2.12 9.15 1.73 9.49 1.39C10.33 0.54 11.5 0 12.75 0C15.26 0 17.25 1.99 17.25 4.5C17.25 8.27 13.85 11.36 8.725 15.925L10 17.25Z" fill="currentColor"/>
+										</svg>
+									</button>
+									<button class="share-btn" title="Поделиться">
+										<svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+											<path d="M12 5.5C13.38 5.5 14.5 4.38 14.5 3C14.5 1.62 13.38 0.5 12 0.5C10.62 0.5 9.5 1.62 9.5 3C9.5 3.18 9.53 3.35 9.57 3.51L4.57 6.51C4.09 6.04 3.45 5.75 2.75 5.75C1.37 5.75 0.25 6.87 0.25 8.25C0.25 9.63 1.37 10.75 2.75 10.75C3.45 10.75 4.09 10.46 4.57 9.99L9.57 12.99C9.53 13.15 9.5 13.32 9.5 13.5C9.5 14.88 10.62 16 12 16C13.38 16 14.5 14.88 14.5 13.5C14.5 12.12 13.38 11 12 11C11.3 11 10.66 11.29 10.18 11.76L5.18 8.76C5.22 8.6 5.25 8.43 5.25 8.25C5.25 8.07 5.22 7.9 5.18 7.74L10.18 4.74C10.66 5.21 11.3 5.5 12 5.5Z" fill="currentColor"/>
+										</svg>
+									</button>
+								</div>
+							</div>
+						</div>
+						<h3>Leviosa</h3>
+						<p class="product-desc">Стильный стул для кафе</p>
+						<div class="price-row">
+							<span class="price">75.000 ₸</span>
+						</div>
+					</article>
+					<article class="product-card">
+						<div class="product-image">
+							<img src="assets/1f73e5634a5dbc0c29efbae1beca6ab40dd9b598.png" alt="Lolito" />
+							<span class="badge discount">-50%</span>
+							<div class="product-overlay">
+								<button class="add-to-cart-btn">Добавить в корзину</button>
+								<div class="product-actions">
+									<button class="favorite-btn" title="Добавить в избранное">
+										<svg width="20" height="18" viewBox="0 0 20 18" fill="none">
+											<path d="M10 17.25L8.525 15.925C3.4 11.36 0 8.27 0 4.5C0 1.99 1.99 0 4.5 0C5.74 0 6.91 0.54 7.75 1.39C8.09 1.73 8.38 2.12 8.62 2.54C8.86 2.12 9.15 1.73 9.49 1.39C10.33 0.54 11.5 0 12.75 0C15.26 0 17.25 1.99 17.25 4.5C17.25 8.27 13.85 11.36 8.725 15.925L10 17.25Z" fill="currentColor"/>
+										</svg>
+									</button>
+									<button class="share-btn" title="Поделиться">
+										<svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+											<path d="M12 5.5C13.38 5.5 14.5 4.38 14.5 3C14.5 1.62 13.38 0.5 12 0.5C10.62 0.5 9.5 1.62 9.5 3C9.5 3.18 9.53 3.35 9.57 3.51L4.57 6.51C4.09 6.04 3.45 5.75 2.75 5.75C1.37 5.75 0.25 6.87 0.25 8.25C0.25 9.63 1.37 10.75 2.75 10.75C3.45 10.75 4.09 10.46 4.57 9.99L9.57 12.99C9.53 13.15 9.5 13.32 9.5 13.5C9.5 14.88 10.62 16 12 16C13.38 16 14.5 14.88 14.5 13.5C14.5 12.12 13.38 11 12 11C11.3 11 10.66 11.29 10.18 11.76L5.18 8.76C5.22 8.6 5.25 8.43 5.25 8.25C5.25 8.07 5.22 7.9 5.18 7.74L10.18 4.74C10.66 5.21 11.3 5.5 12 5.5Z" fill="currentColor"/>
+										</svg>
+									</button>
+								</div>
+							</div>
+						</div>
+						<h3>Lolito</h3>
+						<p class="product-desc">Роскошный большой диван</p>
+						<div class="price-row">
+							<span class="price">210.000 ₸</span>
+							<span class="old-price">420.000 ₸</span>
+						</div>
+					</article>
+					<article class="product-card">
+						<div class="product-image">
+							<img src="assets/4491a0ea43eebd52ea72d60650f31030ec4bf7e6.png" alt="Respira" />
+							<span class="badge new">new</span>
+							<div class="product-overlay">
+								<button class="add-to-cart-btn">Добавить в корзину</button>
+								<div class="product-actions">
+									<button class="favorite-btn" title="Добавить в избранное">
+										<svg width="20" height="18" viewBox="0 0 20 18" fill="none">
+											<path d="M10 17.25L8.525 15.925C3.4 11.36 0 8.27 0 4.5C0 1.99 1.99 0 4.5 0C5.74 0 6.91 0.54 7.75 1.39C8.09 1.73 8.38 2.12 8.62 2.54C8.86 2.12 9.15 1.73 9.49 1.39C10.33 0.54 11.5 0 12.75 0C15.26 0 17.25 1.99 17.25 4.5C17.25 8.27 13.85 11.36 8.725 15.925L10 17.25Z" fill="currentColor"/>
+										</svg>
+									</button>
+									<button class="share-btn" title="Поделиться">
+										<svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+											<path d="M12 5.5C13.38 5.5 14.5 4.38 14.5 3C14.5 1.62 13.38 0.5 12 0.5C10.62 0.5 9.5 1.62 9.5 3C9.5 3.18 9.53 3.35 9.57 3.51L4.57 6.51C4.09 6.04 3.45 5.75 2.75 5.75C1.37 5.75 0.25 6.87 0.25 8.25C0.25 9.63 1.37 10.75 2.75 10.75C3.45 10.75 4.09 10.46 4.57 9.99L9.57 12.99C9.53 13.15 9.5 13.32 9.5 13.5C9.5 14.88 10.62 16 12 16C13.38 16 14.5 14.88 14.5 13.5C14.5 12.12 13.38 11 12 11C11.3 11 10.66 11.29 10.18 11.76L5.18 8.76C5.22 8.6 5.25 8.43 5.25 8.25C5.25 8.07 5.22 7.9 5.18 7.74L10.18 4.74C10.66 5.21 11.3 5.5 12 5.5Z" fill="currentColor"/>
+										</svg>
+									</button>
+								</div>
+							</div>
+						</div>
+						<h3>Respira</h3>
+						<p class="product-desc">Уличный барный стол и табурет</p>
+						<div class="price-row">
+							<span class="price">15.000 ₸</span>
+						</div>
+					</article>
+					<article class="product-card">
+						<div class="product-image">
+							<img src="assets/4491a0ea43eebd52ea72d60650f31030ec4bf7e6.png" alt="Grifo" />
+							<div class="product-overlay">
+								<button class="add-to-cart-btn">Добавить в корзину</button>
+								<div class="product-actions">
+									<button class="favorite-btn" title="Добавить в избранное">
+										<svg width="20" height="18" viewBox="0 0 20 18" fill="none">
+											<path d="M10 17.25L8.525 15.925C3.4 11.36 0 8.27 0 4.5C0 1.99 1.99 0 4.5 0C5.74 0 6.91 0.54 7.75 1.39C8.09 1.73 8.38 2.12 8.62 2.54C8.86 2.12 9.15 1.73 9.49 1.39C10.33 0.54 11.5 0 12.75 0C15.26 0 17.25 1.99 17.25 4.5C17.25 8.27 13.85 11.36 8.725 15.925L10 17.25Z" fill="currentColor"/>
+										</svg>
+									</button>
+									<button class="share-btn" title="Поделиться">
+										<svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+											<path d="M12 5.5C13.38 5.5 14.5 4.38 14.5 3C14.5 1.62 13.38 0.5 12 0.5C10.62 0.5 9.5 1.62 9.5 3C9.5 3.18 9.53 3.35 9.57 3.51L4.57 6.51C4.09 6.04 3.45 5.75 2.75 5.75C1.37 5.75 0.25 6.87 0.25 8.25C0.25 9.63 1.37 10.75 2.75 10.75C3.45 10.75 4.09 10.46 4.57 9.99L9.57 12.99C9.53 13.15 9.5 13.32 9.5 13.5C9.5 14.88 10.62 16 12 16C13.38 16 14.5 14.88 14.5 13.5C14.5 12.12 13.38 11 12 11C11.3 11 10.66 11.29 10.18 11.76L5.18 8.76C5.22 8.6 5.25 8.43 5.25 8.25C5.25 8.07 5.22 7.9 5.18 7.74L10.18 4.74C10.66 5.21 11.3 5.5 12 5.5Z" fill="currentColor"/>
+										</svg>
+									</button>
+								</div>
+							</div>
+						</div>
+						<h3>Grifo</h3>
+						<p class="product-desc">Ночной светильник</p>
+						<div class="price-row">
+							<span class="price">45.000 ₸</span>
+						</div>
+					</article>
+					<article class="product-card">
+						<div class="product-image">
+							<img src="assets/3c0a6c983f9e66e49766034d57360d64e957ff6a.png" alt="Muggo" />
+							<span class="badge new">new</span>
+							<div class="product-overlay">
+								<button class="add-to-cart-btn">Добавить в корзину</button>
+								<div class="product-actions">
+									<button class="favorite-btn" title="Добавить в избранное">
+										<svg width="20" height="18" viewBox="0 0 20 18" fill="none">
+											<path d="M10 17.25L8.525 15.925C3.4 11.36 0 8.27 0 4.5C0 1.99 1.99 0 4.5 0C5.74 0 6.91 0.54 7.75 1.39C8.09 1.73 8.38 2.12 8.62 2.54C8.86 2.12 9.15 1.73 9.49 1.39C10.33 0.54 11.5 0 12.75 0C15.26 0 17.25 1.99 17.25 4.5C17.25 8.27 13.85 11.36 8.725 15.925L10 17.25Z" fill="currentColor"/>
+										</svg>
+									</button>
+									<button class="share-btn" title="Поделиться">
+										<svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+											<path d="M12 5.5C13.38 5.5 14.5 4.38 14.5 3C14.5 1.62 13.38 0.5 12 0.5C10.62 0.5 9.5 1.62 9.5 3C9.5 3.18 9.53 3.35 9.57 3.51L4.57 6.51C4.09 6.04 3.45 5.75 2.75 5.75C1.37 5.75 0.25 6.87 0.25 8.25C0.25 9.63 1.37 10.75 2.75 10.75C3.45 10.75 4.09 10.46 4.57 9.99L9.57 12.99C9.53 13.15 9.5 13.32 9.5 13.5C9.5 14.88 10.62 16 12 16C13.38 16 14.5 14.88 14.5 13.5C14.5 12.12 13.38 11 12 11C11.3 11 10.66 11.29 10.18 11.76L5.18 8.76C5.22 8.6 5.25 8.43 5.25 8.25C5.25 8.07 5.22 7.9 5.18 7.74L10.18 4.74C10.66 5.21 11.3 5.5 12 5.5Z" fill="currentColor"/>
+										</svg>
+									</button>
+								</div>
+							</div>
+						</div>
+						<h3>Muggo</h3>
+						<p class="product-desc">Маленькая кружка</p>
+						<div class="price-row">
+							<span class="price">4.500 ₸</span>
+						</div>
+					</article>
+					<article class="product-card">
+						<div class="product-image">
+							<img src="assets/b67dedd59765b31b26fb533b95b7b43e636201e6.png" alt="Pingky" />
+							<span class="badge discount">-50%</span>
+							<div class="product-overlay">
+								<button class="add-to-cart-btn">Добавить в корзину</button>
+								<div class="product-actions">
+									<button class="favorite-btn" title="Добавить в избранное">
+										<svg width="20" height="18" viewBox="0 0 20 18" fill="none">
+											<path d="M10 17.25L8.525 15.925C3.4 11.36 0 8.27 0 4.5C0 1.99 1.99 0 4.5 0C5.74 0 6.91 0.54 7.75 1.39C8.09 1.73 8.38 2.12 8.62 2.54C8.86 2.12 9.15 1.73 9.49 1.39C10.33 0.54 11.5 0 12.75 0C15.26 0 17.25 1.99 17.25 4.5C17.25 8.27 13.85 11.36 8.725 15.925L10 17.25Z" fill="currentColor"/>
+										</svg>
+									</button>
+									<button class="share-btn" title="Поделиться">
+										<svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+											<path d="M12 5.5C13.38 5.5 14.5 4.38 14.5 3C14.5 1.62 13.38 0.5 12 0.5C10.62 0.5 9.5 1.62 9.5 3C9.5 3.18 9.53 3.35 9.57 3.51L4.57 6.51C4.09 6.04 3.45 5.75 2.75 5.75C1.37 5.75 0.25 6.87 0.25 8.25C0.25 9.63 1.37 10.75 2.75 10.75C3.45 10.75 4.09 10.46 4.57 9.99L9.57 12.99C9.53 13.15 9.5 13.32 9.5 13.5C9.5 14.88 10.62 16 12 16C13.38 16 14.5 14.88 14.5 13.5C14.5 12.12 13.38 11 12 11C11.3 11 10.66 11.29 10.18 11.76L5.18 8.76C5.22 8.6 5.25 8.43 5.25 8.25C5.25 8.07 5.22 7.9 5.18 7.74L10.18 4.74C10.66 5.21 11.3 5.5 12 5.5Z" fill="currentColor"/>
+										</svg>
+									</button>
+								</div>
+							</div>
+						</div>
+						<h3>Pingky</h3>
+						<p class="product-desc">Милый набор для спальни</p>
+						<div class="price-row">
+							<span class="price">210.000 ₸</span>
+							<span class="old-price">420.000 ₸</span>
+						</div>
+					</article>
+					<article class="product-card">
+						<div class="product-image">
+							<img src="assets/01eefd24a8aa07432237436878715846cd38a35f.png" alt="Potty" />
+							<span class="badge new">new</span>
+							<div class="product-overlay">
+								<button class="add-to-cart-btn">Добавить в корзину</button>
+								<div class="product-actions">
+									<button class="favorite-btn" title="Добавить в избранное">
+										<svg width="20" height="18" viewBox="0 0 20 18" fill="none">
+											<path d="M10 17.25L8.525 15.925C3.4 11.36 0 8.27 0 4.5C0 1.99 1.99 0 4.5 0C5.74 0 6.91 0.54 7.75 1.39C8.09 1.73 8.38 2.12 8.62 2.54C8.86 2.12 9.15 1.73 9.49 1.39C10.33 0.54 11.5 0 12.75 0C15.26 0 17.25 1.99 17.25 4.5C17.25 8.27 13.85 11.36 8.725 15.925L10 17.25Z" fill="currentColor"/>
+										</svg>
+									</button>
+									<button class="share-btn" title="Поделиться">
+										<svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+											<path d="M12 5.5C13.38 5.5 14.5 4.38 14.5 3C14.5 1.62 13.38 0.5 12 0.5C10.62 0.5 9.5 1.62 9.5 3C9.5 3.18 9.53 3.35 9.57 3.51L4.57 6.51C4.09 6.04 3.45 5.75 2.75 5.75C1.37 5.75 0.25 6.87 0.25 8.25C0.25 9.63 1.37 10.75 2.75 10.75C3.45 10.75 4.09 10.46 4.57 9.99L9.57 12.99C9.53 13.15 9.5 13.32 9.5 13.5C9.5 14.88 10.62 16 12 16C13.38 16 14.5 14.88 14.5 13.5C14.5 12.12 13.38 11 12 11C11.3 11 10.66 11.29 10.18 11.76L5.18 8.76C5.22 8.6 5.25 8.43 5.25 8.25C5.25 8.07 5.22 7.9 5.18 7.74L10.18 4.74C10.66 5.21 11.3 5.5 12 5.5Z" fill="currentColor"/>
+										</svg>
+									</button>
+								</div>
+							</div>
+						</div>
+						<h3>Potty</h3>
+						<p class="product-desc">Минималистичный цветочный горшок</p>
+						<div class="price-row">
+							<span class="price">15.000 ₸</span>
+						</div>
+					</article>
+				</div>
+				<div class="center-action">
+					<button class="outline-btn">Показать больше</button>
+				</div>
+			</section>
+
+			<section class="inspiration">
+				<div class="inspiration-content">
+					<h2>50+ идей для красивых комнат</h2>
+					<p>
+						Наши дизайнеры уже создали множество прекрасных прототипов комнат, которые вдохновят вас
+					</p>
+					<button class="primary-btn small">Узнать больше</button>
+				</div>
+
+				<div class="inspiration-slider">
+					<div class="slider-container">
+						<div class="slider-track" data-slider-track>
+							<div class="slide active">
+								<div class="slider-main">
+									<img src="assets/37408e444bdba3a6bef9d68df2d9a06e32e96c61.png" alt="Внутренний мир гостиной" />
+									<div class="slider-card">
+										<div class="slider-meta">
+											<span>01</span>
+											<span class="line"></span>
+											<span>Гостиная</span>
+										</div>
+										<h3>Внутренний мир</h3>
+									</div>
+									<button class="slider-cta" data-slider-cta>
+										<svg width="24" height="14" viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M17 1L23 7L17 13M0 7H23" stroke="white" stroke-width="1.5"/>
+										</svg>
+									</button>
+								</div>
+								<div class="slider-side">
+									<img src="assets/5d5bc0a53955a248508269d19cf26f56b5e5adf5.png" alt="Столовая" />
+									<img src="assets/19cccd0f64cd762e08e97b4f211ef59412e77241.png" alt="Спальня" />
+								</div>
+							</div>
+
+							<div class="slide">
+								<div class="slider-main">
+									<img src="assets/5d5bc0a53955a248508269d19cf26f56b5e5adf5.png" alt="Элегантная столовая" />
+									<div class="slider-card">
+										<div class="slider-meta">
+											<span>02</span>
+											<span class="line"></span>
+											<span>Столовая</span>
+										</div>
+										<h3>Элегантная столовая</h3>
+									</div>
+									<button class="slider-cta" data-slider-cta>
+										<svg width="24" height="14" viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M17 1L23 7L17 13M0 7H23" stroke="white" stroke-width="1.5"/>
+										</svg>
+									</button>
+								</div>
+								<div class="slider-side">
+									<img src="assets/19cccd0f64cd762e08e97b4f211ef59412e77241.png" alt="Спальня" />
+									<img src="assets/37408e444bdba3a6bef9d68df2d9a06e32e96c61.png" alt="Гостиная" />
+								</div>
+							</div>
+
+							<div class="slide">
+								<div class="slider-main">
+									<img src="assets/19cccd0f64cd762e08e97b4f211ef59412e77241.png" alt="Уютная спальня" />
+									<div class="slider-card">
+										<div class="slider-meta">
+											<span>03</span>
+											<span class="line"></span>
+											<span>Спальня</span>
+										</div>
+										<h3>Уютная спальня</h3>
+									</div>
+									<button class="slider-cta" data-slider-cta>
+										<svg width="24" height="14" viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M17 1L23 7L17 13M0 7H23" stroke="white" stroke-width="1.5"/>
+										</svg>
+									</button>
+								</div>
+								<div class="slider-side">
+									<img src="assets/37408e444bdba3a6bef9d68df2d9a06e32e96c61.png" alt="Гостиная" />
+									<img src="assets/5d5bc0a53955a248508269d19cf26f56b5e5adf5.png" alt="Столовая" />
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="slider-controls">
+						<div class="slider-indicators">
+							<button class="indicator active" data-slide="0"></button>
+							<button class="indicator" data-slide="1"></button>
+							<button class="indicator" data-slide="2"></button>
+						</div>
+						<button class="slider-nav" data-slider-next>
+							<svg width="24" height="14" viewBox="0 0 24 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M17 1L23 7L17 13M0 7H23" stroke="#B88E2F" stroke-width="1.5"/>
+							</svg>
+						</button>
+					</div>
+				</div>
+			</section>
+
+			<footer class="site-footer">
+				<div class="footer-top">
+					<div class="footer-brand">
+						<h3>Furniro.</h3>
+						<p>ул. Тауелсиздік, 10, Астана, Казахстан</p>
+					</div>
+					<div class="footer-links">
+						<h4>Ссылки</h4>
+						<a href="#">Главная</a>
+						<a href="#">Магазин</a>
+						<a href="#">О нас</a>
+						<a href="#">Контакты</a>
+					</div>
+					<div class="footer-links">
+						<h4>Помощь</h4>
+						<a href="#">Варианты оплаты</a>
+						<a href="#">Возврат</a>
+						<a href="#">Политика конфиденциальности</a>
+					</div>
+					<div class="footer-newsletter">
+						<h4>Оставить заявку</h4>
+						<form class="request-form">
+							<input type="text" placeholder="Ваше имя" required />
+							<input type="tel" placeholder="Номер телефона" required />
+							<button type="submit">ОТПРАВИТЬ</button>
+						</form>
+					</div>
+				</div>
+				<div class="footer-bottom">
+					<p>2026 furnino. Все права защищены</p>
+				</div>
+			</footer>
+		</div>
+		<script src="main.js"></script>
+	</body>
+</html>
